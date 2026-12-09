@@ -38,7 +38,7 @@ The project can be installed in any directory.
 Clone the repository:
 
 ```powershell
-git clone https://github.com/AnantTux/intellibin-smart-waste-classifier.git
+git clone https://github.com/anant-unbound/intellibin-smart-waste-classifier.git
 cd intellibin-smart-waste-classifier
 ```
 
@@ -68,7 +68,7 @@ python -m pip install -r requirements.txt
 Clone the repository:
 
 ```bash
-git clone https://github.com/AnantTux/intellibin-smart-waste-classifier.git
+git clone https://github.com/anant-unbound/intellibin-smart-waste-classifier.git
 cd intellibin-smart-waste-classifier
 ```
 
@@ -157,8 +157,7 @@ start_intellibin.ps1            Optional Windows launcher
 Waste_management - BackEnd Improved.ipynb
                                 Training and evaluation notebook
 models/legacy_cnn/              Original CNN notebook
-feedback_dataset/               Private local correction images
-useless/                        Private local archive
+feedback_dataset/               Private local correction images (gitignored)
 ```
 
 ## Privacy
@@ -221,4 +220,4 @@ should be faster.
 
 ## Repository
 
-<https://github.com/AnantTux/intellibin-smart-waste-classifier>
+<https://github.com/anant-unbound/intellibin-smart-waste-classifier>
